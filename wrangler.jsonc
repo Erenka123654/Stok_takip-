@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "servistakip",
+  "main": "dist-worker/index.js",
+  "compatibility_date": "2026-09-17",
+  "assets": { "directory": "./dist", "binding": "ASSETS", "not_found_handling": "single-page-application" },
+  "d1_databases": [{ "binding": "DB", "database_name": "servistakip-db", "database_id": "REPLACE_WITH_D1_DATABASE_ID", "migrations_dir": "migrations" }],
+  "r2_buckets": [{ "binding": "FILES", "bucket_name": "servistakip-private" }],
+  "vars": { "APP_ORIGIN": "http://localhost:5173", "ENVIRONMENT": "development" }
+}
